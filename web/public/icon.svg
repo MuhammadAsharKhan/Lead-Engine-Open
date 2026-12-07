@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Lead Engine">
+  <rect width="192" height="192" rx="36" fill="#0f5f63" />
+  <path d="M48 132V60h18v56h44v16H48z" fill="#fcfcfb" />
+  <circle cx="128" cy="76" r="16" fill="#fcfcfb" />
+  <path d="M112 132v-24a16 16 0 0 1 32 0v24h-16v-22a0 0 0 0 0 0 0h-16z" fill="#fcfcfb" />
+</svg>

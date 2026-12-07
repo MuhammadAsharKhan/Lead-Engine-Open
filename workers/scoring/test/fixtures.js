@@ -1,0 +1,85 @@
+/** Test fixtures: one settings document and the template set the seeded database holds. */
+
+export const settings = {
+  sender: {
+    name: 'Test Sender',
+    company: 'Lead Engine',
+    email: 'sender@lead-engine.test',
+    postalAddress: '1 Test Street, Dubai',
+    optOutLine: 'Reply STOP to opt out.',
+    bookingUrl: 'https://cal.com/lead-engine/intro',
+    websiteUrl: 'https://lead-engine.test',
+  },
+  linkedinNoteLimit: 200,
+  priorityCountries: ['AE', 'SA'],
+  defaultTz: 'Asia/Dubai',
+};
+
+export const templateFixtures = [
+  {
+    name: 'WhatsApp first message A',
+    channel: 'whatsapp',
+    kind: 'first',
+    step: 0,
+    variant: 'A',
+    language: 'en',
+    active: true,
+    body: 'Hello {{name}}, this is {{sender.name}}. We help {{industry}} businesses in {{city}} keep {{productLine}} in one place. Would a 10 minute look next week help?',
+  },
+  {
+    name: 'Email first message A',
+    channel: 'email',
+    kind: 'first',
+    step: 0,
+    variant: 'A',
+    language: 'en',
+    active: true,
+    subject: 'A quick note for {{name}}',
+    body: 'Hi {{name}} team,\n\n{{opener}}\n\nWe help {{industry}} teams in {{city}} keep {{productLine}} in one place, so month-end stops living in spreadsheets.\n\n{{question}}',
+  },
+  {
+    name: 'Email first message B',
+    channel: 'email',
+    kind: 'first',
+    step: 0,
+    variant: 'B',
+    language: 'en',
+    active: true,
+    subject: '{{name}}: attendance and payslips in one place',
+    body: 'Hello {{name}},\n\n{{opener}}\n\nMost {{industry}} teams in {{city}} still track attendance and leave in chat groups and spreadsheets. We put {{productLine}} in one place, so the month-end pack takes minutes.\n\nHow are you tracking attendance and leave today?',
+  },
+  {
+    name: 'LinkedIn first message A',
+    channel: 'linkedin',
+    kind: 'first',
+    step: 0,
+    variant: 'A',
+    language: 'en',
+    active: true,
+    body: 'Hi {{name}} - we put {{productLine}} in one place for {{industry}} teams. Worth a quick look?',
+  },
+  {
+    name: 'WhatsApp follow-up 1',
+    channel: 'whatsapp',
+    kind: 'followup',
+    step: 1,
+    variant: 'A',
+    language: 'en',
+    active: true,
+    body: 'Hello {{name}}, following up on my message about {{productLine}} for your {{city}} team. Is a quick call useful?',
+  },
+];
+
+export const plainLead = {
+  name: 'Al Noor Construction',
+  industry: 'construction',
+  country: 'AE',
+  city: 'Dubai',
+  website: 'https://alnoor-construction.test',
+  domain: 'alnoor-construction.test',
+  emails: [{ address: 'hr@alnoor-construction.test', verified: 'valid', mxOk: true }],
+  phones: [{ e164: '+971501234567', type: 'mobile' }],
+  signals: { branches: 3, hasCareersPage: true, hiringHr: true, shiftIndustry: true, sizeHint: 'large' },
+  stage: 'new',
+  optedOut: false,
+};

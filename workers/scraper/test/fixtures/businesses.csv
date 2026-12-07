@@ -1,0 +1,31 @@
+name,phone,website,address,city,country,industry,email
+Al Noor Clinic,+971 50 100 0001,http://127.0.0.1:4517/,1 Al Wasl Road,Dubai,AE,clinics,
+Desert Rose Dental,+971 50 100 0002,http://127.0.0.2:4517/,2 Al Wasl Road,Dubai,AE,clinics,
+Falcon Optics,+971 50 100 0003,http://127.0.0.3:4517/,3 Al Wasl Road,Dubai,AE,clinics,
+Gulf Star Pharmacy,+971 50 100 0004,http://127.0.0.4:4517/,4 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-4.example
+Emirates Prime Lab,+971 50 100 0005,http://127.0.0.5:4517/,5 Al Wasl Road,Dubai,AE,clinics,
+Oasis Physio,+971 50 100 0006,http://127.0.0.6:4517/,6 Al Wasl Road,Dubai,AE,clinics,
+Pearl Diagnostics,+971 50 100 0007,http://127.0.0.7:4517/,7 Al Wasl Road,Dubai,AE,clinics,
+Cedar Medical,+971 50 100 0008,http://127.0.0.8:4517/,8 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-8.example
+Marina Health,+971 50 100 0009,http://127.0.0.9:4517/,9 Al Wasl Road,Dubai,AE,clinics,
+Sunrise Pediatrics,+971 50 100 0010,http://127.0.0.10:4517/,10 Al Wasl Road,Dubai,AE,clinics,
+Blue Palm Clinic,+971 50 100 0011,http://127.0.0.11:4517/,11 Al Wasl Road,Dubai,AE,clinics,
+Golden Sands Hospital,+971 50 100 0012,http://127.0.0.12:4517/,12 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-12.example
+Crescent Care,+971 50 100 0013,http://127.0.0.13:4517/,13 Al Wasl Road,Dubai,AE,clinics,
+Mirage Medical,+971 50 100 0014,http://127.0.0.14:4517/,14 Al Wasl Road,Dubai,AE,clinics,
+Sahara Wellness,+971 50 100 0015,http://127.0.0.15:4517/,15 Al Wasl Road,Dubai,AE,clinics,
+Oasis Dental,+971 50 100 0016,http://127.0.0.16:4517/,16 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-16.example
+Harbour Clinic,+971 50 100 0017,http://127.0.0.17:4517/,17 Al Wasl Road,Dubai,AE,clinics,
+Falcon Medical,+971 50 100 0018,http://127.0.0.18:4517/,18 Al Wasl Road,Dubai,AE,clinics,
+Rosewood Health,+971 50 100 0019,http://127.0.0.19:4517/,19 Al Wasl Road,Dubai,AE,clinics,
+Jasmine Clinic,+971 50 100 0020,http://127.0.0.20:4517/,20 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-20.example
+Nakheel Medical,+971 50 100 0021,http://127.0.0.21:4517/,21 Al Wasl Road,Dubai,AE,clinics,
+Zayed Clinic,+971 50 100 0022,http://127.0.0.22:4517/,22 Al Wasl Road,Dubai,AE,clinics,
+Meadow Health,+971 50 100 0023,http://127.0.0.23:4517/,23 Al Wasl Road,Dubai,AE,clinics,
+Silver Line Clinic,+971 50 100 0024,http://127.0.0.24:4517/,24 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-24.example
+Crystal Care,+971 50 100 0025,http://127.0.0.25:4517/,25 Al Wasl Road,Dubai,AE,clinics,
+Dune Medical,+971 50 100 0026,http://127.0.0.26:4517/,26 Al Wasl Road,Dubai,AE,clinics,
+Palm Grove Clinic,+971 50 100 0027,http://127.0.0.27:4517/,27 Al Wasl Road,Dubai,AE,clinics,
+Amber Health,+971 50 100 0028,http://127.0.0.28:4517/,28 Al Wasl Road,Dubai,AE,clinics,front.desk@mock-clinic-28.example
+Coral Clinic,+971 50 100 0029,http://127.0.0.29:4517/,29 Al Wasl Road,Dubai,AE,clinics,
+Lighthouse Medical,+971 50 100 0030,http://127.0.0.30:4517/,30 Al Wasl Road,Dubai,AE,clinics,

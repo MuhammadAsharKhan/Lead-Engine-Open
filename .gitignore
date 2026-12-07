@@ -1,0 +1,15 @@
+node_modules
+.env
+
+# Cloned per machine (AGPL-3.0, own git history) and the CSVs it writes
+vendor/
+data/
+backups/
+dist/
+*.log
+
+# local artifacts
+.freebuff/
+coverage/
+.DS_Store
+*.tsbuildinfo

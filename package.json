@@ -1,0 +1,26 @@
+{
+  "name": "lead-engine",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "workspaces": ["shared", "server", "web", "workers/scraper", "workers/scoring"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @lead-engine/server\" \"npm run dev -w @lead-engine/web\"",
+    "test": "npm test --workspaces --if-present",
+    "seed": "npm run seed -w @lead-engine/server",
+    "migrate:multitenant": "npm run migrate:multitenant -w @lead-engine/server",
+    "backup": "npm run backup -w @lead-engine/server",
+    "restore:check": "npm run restore:check -w @lead-engine/server",
+    "acceptance": "node scripts/acceptance.mjs",
+    "secret-scan": "node scripts/secret-scan.mjs",
+    "build": "npm run build -w @lead-engine/web",
+    "scrape": "npm run scrape -w @lead-engine/scraper --",
+    "enrich": "npm run enrich -w @lead-engine/scraper --",
+    "jobs": "npm run jobs -w @lead-engine/scraper --",
+    "dedupe": "npm run dedupe -w @lead-engine/scraper --",
+    "score": "npm run score -w @lead-engine/scoring --",
+    "personalize": "npm run personalize -w @lead-engine/scoring --",
+    "eval": "npm run eval -w @lead-engine/scoring --"
+  },
+  "devDependencies": { "concurrently": "^9.0.0", "vitest": "^2.0.0" }
+}

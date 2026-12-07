@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "leads": [
+    {
+      "name": "Al Noor Construction",
+      "industry": "construction",
+      "country": "AE",
+      "city": "Dubai",
+      "website": "https://alnoor-construction.test",
+      "domain": "alnoor-construction.test",
+      "emails": [
+        {
+          "address": "hr@alnoor-construction.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971501234567",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 3,
+        "hasCareersPage": true,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "large",
+        "excerpt": "Al Noor Construction is a construction business in Dubai. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Gulf Star Facilities",
+      "industry": "facilities and cleaning",
+      "country": "SA",
+      "city": "Riyadh",
+      "website": "https://gulfstar-facilities.test",
+      "domain": "gulfstar-facilities.test",
+      "emails": [
+        {
+          "address": "admin@gulfstar-facilities.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+966501234567",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": false,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "medium",
+        "excerpt": "Gulf Star Facilities is a facilities and cleaning business in Riyadh. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Emirates Prime Security",
+      "industry": "security services",
+      "country": "AE",
+      "city": "Abu Dhabi",
+      "website": "https://emiratesprime-security.test",
+      "domain": "emiratesprime-security.test",
+      "emails": [
+        {
+          "address": "ops@emiratesprime-security.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971509876543",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 1,
+        "hasCareersPage": true,
+        "hiringHr": false,
+        "shiftIndustry": true,
+        "sizeHint": "small",
+        "excerpt": "Emirates Prime Security is a security services business in Abu Dhabi. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Desert Rose Logistics",
+      "industry": "logistics",
+      "country": "QA",
+      "city": "Doha",
+      "website": "https://desertrose-logistics.test",
+      "domain": "desertrose-logistics.test",
+      "emails": [
+        {
+          "address": "info@desertrose-logistics.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+97455123456",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": false,
+        "hiringHr": false,
+        "shiftIndustry": true,
+        "sizeHint": "unknown",
+        "excerpt": "Desert Rose Logistics is a logistics business in Doha. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Falcon Restaurants",
+      "industry": "restaurants and hospitality",
+      "country": "KW",
+      "city": "Kuwait City",
+      "website": "https://falcon-restaurants.test",
+      "domain": "falcon-restaurants.test",
+      "emails": [
+        {
+          "address": "hr@falcon-restaurants.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+96551234567",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 0,
+        "hasCareersPage": false,
+        "hiringHr": false,
+        "shiftIndustry": true,
+        "sizeHint": "small",
+        "excerpt": "Falcon Restaurants is a restaurants and hospitality business in Kuwait City. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Al Safa Trading",
+      "industry": "retail",
+      "country": "AE",
+      "city": "Sharjah",
+      "website": "https://alsafa-trading.test",
+      "domain": "alsafa-trading.test",
+      "emails": [
+        {
+          "address": "office@alsafa-trading.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971567654321",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 5,
+        "hasCareersPage": true,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "large",
+        "excerpt": "Al Safa Trading is a retail business in Sharjah. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Al Manara Clinic",
+      "industry": "clinics",
+      "country": "AE",
+      "city": "Dubai",
+      "website": "https://almanara-clinic.test",
+      "domain": "almanara-clinic.test",
+      "emails": [
+        {
+          "address": "reception@almanara-clinic.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971501112233",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": true,
+        "hiringHr": false,
+        "shiftIndustry": false,
+        "sizeHint": "medium",
+        "excerpt": "Al Manara Clinic is a clinics business in Dubai. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Pearl Staffing",
+      "industry": "staffing agency",
+      "country": "SA",
+      "city": "Jeddah",
+      "website": "https://pearl-staffing.test",
+      "domain": "pearl-staffing.test",
+      "emails": [
+        {
+          "address": "hello@pearl-staffing.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+966555556666",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": false,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "medium",
+        "excerpt": "Pearl Staffing is a staffing agency business in Jeddah. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Marina Academy",
+      "industry": "schools and training",
+      "country": "AE",
+      "city": "Dubai",
+      "website": "https://marina-academy.test",
+      "domain": "marina-academy.test",
+      "emails": [
+        {
+          "address": "admin@marina-academy.test",
+          "verified": "unknown",
+          "mxOk": false
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971505556677",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 1,
+        "hasCareersPage": true,
+        "hiringHr": false,
+        "shiftIndustry": false,
+        "sizeHint": "small",
+        "excerpt": "Marina Academy is a schools and training business in Dubai. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "C",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Crescent Real Estate",
+      "industry": "real estate",
+      "country": "AE",
+      "city": "Dubai",
+      "emails": [],
+      "phones": [
+        {
+          "e164": "+971502223344",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 0,
+        "hasCareersPage": false,
+        "hiringHr": false,
+        "shiftIndustry": false,
+        "sizeHint": "small",
+        "excerpt": "Crescent Real Estate is a real estate business in Dubai. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "C",
+      "channels": [
+        "whatsapp",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Oasis Contracting",
+      "industry": "construction",
+      "country": "SA",
+      "city": "Dammam",
+      "emails": [],
+      "phones": [
+        {
+          "e164": "+966533334444",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 3,
+        "hasCareersPage": false,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "medium",
+        "excerpt": "Oasis Contracting is a construction business in Dammam. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Blue Horizon Logistics",
+      "industry": "logistics",
+      "country": "AE",
+      "city": "Abu Dhabi",
+      "website": "https://bluehorizon-logistics.test",
+      "domain": "bluehorizon-logistics.test",
+      "emails": [
+        {
+          "address": "people@bluehorizon-logistics.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971504445566",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": true,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "large",
+        "excerpt": "Blue Horizon Logistics is a logistics business in Abu Dhabi. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Golden Sands Cleaning",
+      "industry": "facilities and cleaning",
+      "country": "KW",
+      "city": "Kuwait City",
+      "website": "https://goldensands-cleaning.test",
+      "domain": "goldensands-cleaning.test",
+      "emails": [
+        {
+          "address": "info@goldensands-cleaning.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+96522334455",
+          "type": "landline"
+        }
+      ],
+      "signals": {
+        "branches": 3,
+        "hasCareersPage": true,
+        "hiringHr": false,
+        "shiftIndustry": true,
+        "sizeHint": "medium",
+        "excerpt": "Golden Sands Cleaning is a facilities and cleaning business in Kuwait City. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Al Reem Security",
+      "industry": "security services",
+      "country": "OM",
+      "city": "Muscat",
+      "website": "https://alreem-security.test",
+      "domain": "alreem-security.test",
+      "emails": [
+        {
+          "address": "admin@alreem-security.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+96891234567",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": false,
+        "hiringHr": false,
+        "shiftIndustry": true,
+        "sizeHint": "small",
+        "excerpt": "Al Reem Security is a security services business in Muscat. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Pioneer Hospitality",
+      "industry": "restaurants and hospitality",
+      "country": "BH",
+      "city": "Manama",
+      "website": "https://pioneer-hospitality.test",
+      "domain": "pioneer-hospitality.test",
+      "emails": [
+        {
+          "address": "hr@pioneer-hospitality.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+97333445566",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 1,
+        "hasCareersPage": true,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "medium",
+        "excerpt": "Pioneer Hospitality is a restaurants and hospitality business in Manama. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Cedar Medical Centre",
+      "industry": "clinics",
+      "country": "SA",
+      "city": "Riyadh",
+      "website": "https://cedar-medical.test",
+      "domain": "cedar-medical.test",
+      "emails": [
+        {
+          "address": "office@cedar-medical.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+966112233445",
+          "type": "landline"
+        }
+      ],
+      "signals": {
+        "branches": 3,
+        "hasCareersPage": true,
+        "hiringHr": false,
+        "shiftIndustry": false,
+        "sizeHint": "medium",
+        "excerpt": "Cedar Medical Centre is a clinics business in Riyadh. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Delta Retail Group",
+      "industry": "retail",
+      "country": "AE",
+      "city": "Dubai",
+      "website": "https://delta-retail.test",
+      "domain": "delta-retail.test",
+      "emails": [
+        {
+          "address": "info@delta-retail.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+971507778899",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 0,
+        "hasCareersPage": false,
+        "hiringHr": false,
+        "shiftIndustry": true,
+        "sizeHint": "small",
+        "excerpt": "Delta Retail Group is a retail business in Dubai. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Alpha Infra Builders",
+      "industry": "construction",
+      "country": "IN",
+      "city": "Bengaluru",
+      "website": "https://alpha-infra.test",
+      "domain": "alpha-infra.test",
+      "emails": [
+        {
+          "address": "hr@alpha-infra.test",
+          "verified": "valid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+919876543210",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": true,
+        "hiringHr": true,
+        "shiftIndustry": true,
+        "sizeHint": "large",
+        "excerpt": "Alpha Infra Builders is a construction business in Bengaluru. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "A",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Silver Line Institute",
+      "industry": "schools and training",
+      "country": "PK",
+      "city": "Karachi",
+      "emails": [
+        {
+          "address": "admissions@silverline.test",
+          "verified": "invalid",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+923001234567",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 1,
+        "hasCareersPage": false,
+        "hiringHr": false,
+        "shiftIndustry": false,
+        "sizeHint": "small",
+        "excerpt": "Silver Line Institute is a schools and training business in Karachi. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "C",
+      "channels": [
+        "whatsapp",
+        "linkedin"
+      ]
+    },
+    {
+      "name": "Cedar Property Partners",
+      "industry": "real estate",
+      "country": "GB",
+      "city": "London",
+      "website": "https://cedar-property.test",
+      "domain": "cedar-property.test",
+      "emails": [
+        {
+          "address": "hello@cedar-property.test",
+          "verified": "unknown",
+          "mxOk": true
+        }
+      ],
+      "phones": [
+        {
+          "e164": "+447700900123",
+          "type": "mobile"
+        }
+      ],
+      "signals": {
+        "branches": 2,
+        "hasCareersPage": true,
+        "hiringHr": false,
+        "shiftIndustry": false,
+        "sizeHint": "medium",
+        "excerpt": "Cedar Property Partners is a real estate business in London. The team keeps attendance and leave records on paper."
+      },
+      "expectedTier": "B",
+      "channels": [
+        "whatsapp",
+        "email",
+        "linkedin"
+      ]
+    }
+  ]
+}

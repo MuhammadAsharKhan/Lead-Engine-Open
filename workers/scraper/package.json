@@ -1,0 +1,32 @@
+{
+  "name": "@lead-engine/scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tool 1: lead discovery and enrichment.",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "scrape": "node --env-file=../../.env src/cli.js scrape",
+    "enrich": "node --env-file=../../.env src/cli.js enrich",
+    "jobs": "node --env-file=../../.env src/cli.js jobs",
+    "dedupe": "node --env-file=../../.env src/cli.js dedupe",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@lead-engine/shared": "*",
+    "apify-client": "^2.9.0",
+    "cheerio": "^1.0.0",
+    "csv-parse": "^5.6.0",
+    "mongoose": "^8.9.0",
+    "p-queue": "^8.0.1",
+    "pino": "^9.5.0",
+    "robots-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.0",
+    "vitest": "^2.0.0"
+  }
+}

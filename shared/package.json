@@ -1,0 +1,23 @@
+{
+  "name": "@lead-engine/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./models": "./src/models/index.js",
+    "./constants": "./src/constants.js",
+    "./helpers": "./src/helpers.js",
+    "./schemas": "./src/schemas.js",
+    "./guardrails": "./src/guardrails.js"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.11.0",
+    "mongoose": "^8.9.0",
+    "zod": "^3.23.8"
+  }
+}

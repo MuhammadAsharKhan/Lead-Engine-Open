@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "tiers": { "A": 70, "B": 40 },
+  "branchesMinimum": 2,
+  "weights": {
+    "shiftIndustry": 25,
+    "branches": 15,
+    "careersPage": 10,
+    "hiringHr": 20,
+    "sizeHint": 10,
+    "usableEmailValid": 10,
+    "usableEmailUnknown": 5,
+    "whatsappCapable": 10,
+    "priorityCountry": 5,
+    "noWebsiteNoEmail": -30
+  }
+}

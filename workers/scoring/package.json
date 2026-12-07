@@ -1,0 +1,25 @@
+{
+  "name": "@lead-engine/scoring",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tool 2: scoring and template drafts.",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "score": "node --env-file=../../.env src/cli.js score",
+    "personalize": "node --env-file=../../.env src/cli.js personalize",
+    "eval": "node --env-file=../../.env src/cli.js eval",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@lead-engine/shared": "*",
+    "mongoose": "^8.9.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.0",
+    "vitest": "^2.0.0"
+  }
+}
