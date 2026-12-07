@@ -1,5 +1,6 @@
 # Lead Engine
 
+[![CI](https://github.com/MuhammadAsharKhan/Lead-Engine-Open/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MuhammadAsharKhan/Lead-Engine-Open/actions/workflows/ci.yml)
 ![Node.js 24](https://img.shields.io/badge/Node.js-24-5FA04E?logo=nodedotjs&logoColor=white)
 ![License MIT](https://img.shields.io/badge/License-MIT-3DA639)
 ![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
