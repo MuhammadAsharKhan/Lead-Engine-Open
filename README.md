@@ -18,15 +18,15 @@ Nothing is sent automatically.
 
 ![Cockpit queue with a Tier A lead and its email draft](assets/02-cockpit.png)
 
-**Pipeline.** Every lead by stage, with tier and score on each card.
+**Pipeline.** Every lead by stage, with tier and stage on each card.
 
-![Pipeline board with New, Contacted, Replied and Demo booked columns](assets/03-pipeline.png)
+![Pipeline board with New, Contacted and Replied columns](assets/03-pipeline.png)
 
 **Leads.** Filter the list, check contacts and scores, then open a lead for the full history.
 
 ![Leads table with country, industry, tier, stage, contacts and score columns](assets/04-leads.png)
 
-Screenshots use the 200 leads created by `npm run seed`.
+Screenshots come from a demo workspace with sample data: the 200 leads, templates and drafts from `npm run seed`, plus the stages, contacts and tasks a working week leaves behind. They are not customer data.
 
 ## Top features
 
