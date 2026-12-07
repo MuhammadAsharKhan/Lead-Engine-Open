@@ -221,6 +221,6 @@ operation is in `docs/RUNBOOK.md`.
 
 ## License and responsible use
 
-No license file is included yet. Add one before publishing if you intend the code to be reused.
+Released under the MIT License. See [LICENSE](LICENSE).
 Cold outreach rules differ by country. You are responsible for consent, opt-out handling, data
 protection law and the terms of every source and provider you connect.
