@@ -126,3 +126,4 @@ Checks: `npm test`, `npm run build`, `npm run acceptance`.
 MIT. See [LICENSE](LICENSE).
 
 Cold outreach rules differ by country. You are responsible for consent, opt-out handling, data protection law and the terms of every source and provider you connect.
+
